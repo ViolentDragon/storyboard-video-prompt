@@ -1,0 +1,5 @@
+name: storyboard_video_prompt
+title: 分镜视频提示词
+description: 按统一提示词加分段分镜的格式生成视频，每段10秒，可选四镜硬切或电影连续运镜两种拍法，原生竖屏或横屏，可做一分钟到一小时的长片，分镜内部完成不逐段展示，只交付合成好的完整成片，用户每次要求生成视频时默认使用。
+category: Media and creativity
+include_in_prompt: true
